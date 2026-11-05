@@ -19,6 +19,8 @@
 | **[Evaluation](https://github.com/joerV2/project/wiki/Evaluation)** | Оценка идей тремя экспертами и обоснование выбора победителя |
 | **[Concept](https://github.com/joerV2/project/wiki/Concept)** | Концепция, устав, классификация, ограничения и экономика проекта |
 | **[Stakeholders](https://github.com/joerV2/project/wiki/Stakeholders)** | Реестр заинтересованных сторон и матрица «интерес/влияние» |
+| [Team](https://github.com/joerV2/project/wiki/Team) | Состав команды, распределение обязанностей и матрица RACI |
+| [Development](https://github.com/joerV2/project/wiki/Development) | Модель жизненного цикла, методология разработки, Scrum и Kanban |
 
 ## Команда и эксперты
 
