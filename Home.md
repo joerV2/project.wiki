@@ -21,6 +21,10 @@
 | **[Stakeholders](https://github.com/joerV2/project/wiki/Stakeholders)** | Реестр заинтересованных сторон и матрица «интерес/влияние» |
 | [Team](https://github.com/joerV2/project/wiki/Team) | Состав команды, распределение обязанностей и матрица RACI |
 | [Development](https://github.com/joerV2/project/wiki/Development) | Модель жизненного цикла, методология разработки, Scrum и Kanban |
+| [Requirements](https://github.com/joerV2/project/wiki/Requirements) | Функциональные требования и пользовательские сценарии |
+| [Non-functional-requirements](https://github.com/joerV2/project/wiki/Non-functional-requirements) | Нефункциональные требования и ограничения |
+| [Architecture](https://github.com/joerV2/project/wiki/Architecture) | Архитектура системы и HLD-диаграмма |
+| [WBS](https://github.com/joerV2/project/wiki/WBS) | Структурная декомпозиция проекта и связь с бэклогом |
 
 ## Команда и эксперты
 
