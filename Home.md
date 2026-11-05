@@ -57,6 +57,11 @@
 - [ ] Первый релиз с GUI и модулем «Умные карточки» (3 месяца)
 - [ ] Первые платные подписчики (8–12 месяцев)
 
+## Команда и процесс разработки
+
+- [Team](https://github.com/joerV2/project/wiki/Team) — состав команды, распределение обязанностей и матрица RACI.
+- [Development](https://github.com/joerV2/project/wiki/Development) — модель жизненного цикла, методология разработки, Scrum и Kanban.
+
 ---
 
 *Репозиторий проекта: [github.com/joerV2/project](https://github.com/joerV2/project)*
