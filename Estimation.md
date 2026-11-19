@@ -104,4 +104,4 @@ $$
 ## 6. Ссылки
 
 - [GitHub Project — задачи, оценки и статусы](https://github.com/users/joerV2/projects/1)
-- [Road Map — календарный план проекта](https://github.com/users/joerV2/projects/3)
+- [Road Map — календарный план проекта](https://github.com/users/joerV2/projects/1/views/3)
