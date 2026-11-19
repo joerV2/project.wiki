@@ -25,6 +25,7 @@
 | [Non-functional-requirements](https://github.com/joerV2/project/wiki/Non%E2%80%90functional%E2%80%90requirements) | Нефункциональные требования и ограничения |
 | [Architecture](https://github.com/joerV2/project/wiki/Architecture) | Архитектура системы и HLD-диаграмма |
 | [WBS](https://github.com/joerV2/project/wiki/WBS) | Структурная декомпозиция проекта и связь с бэклогом |
+| [Estimation](https://github.com/joerV2/project/wiki/Estimation) | Распределение времени на выполнение проекта|
 
 ## Команда и эксперты
 
