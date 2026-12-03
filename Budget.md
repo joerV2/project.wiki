@@ -8,7 +8,7 @@
 
 ## Документ бюджета
 
-[Бюджет проекта в Google Sheets](ССЫЛКА_GOOGLE_SHEETS)
+[Бюджет проекта в Google Sheets](https://docs.google.com/spreadsheets/d/1zozrUFYKDycjqg9qQTZabNv6RpwnTxgLMllB-mMjwPM/edit?usp=sharing)
 
 Документ открыт для публичного просмотра. Все зависимые показатели автоматически пересчитываются при изменении исходных данных.
 
