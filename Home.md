@@ -26,6 +26,7 @@
 | [Architecture](https://github.com/joerV2/project/wiki/Architecture) | Архитектура системы и HLD-диаграмма |
 | [WBS](https://github.com/joerV2/project/wiki/WBS) | Структурная декомпозиция проекта и связь с бэклогом |
 | [Estimation](https://github.com/joerV2/project/wiki/Estimation) | Распределение времени на выполнение проекта|
+| [Budget](https://github.com/joerV2/project/wiki/Budget) |  Бюджет проекта|
 
 ## Команда и эксперты
 
