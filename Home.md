@@ -27,6 +27,7 @@
 | [WBS](https://github.com/joerV2/project/wiki/WBS) | Структурная декомпозиция проекта и связь с бэклогом |
 | [Estimation](https://github.com/joerV2/project/wiki/Estimation) | Распределение времени на выполнение проекта|
 | [Budget](https://github.com/joerV2/project/wiki/Budget) |  Бюджет проекта|
+- [Defense](https://github.com/joerV2/project/wiki/Defense) — итоговая защита проекта, презентация и результаты разработки.
 
 ## Команда и эксперты
 
